@@ -22,10 +22,11 @@ https://github.com/Axin-here/Sesame-F-Themes
 | 深海极光 | SEA | [themes/sf43-sea.sftheme](themes/sf43-sea.sftheme) |
 | 薄荷年轮 | MINT | [themes/sf43-mint.sftheme](themes/sf43-mint.sftheme) |
 | 朱砂月历 | DATE | [themes/sf43-date.sftheme](themes/sf43-date.sftheme) |
+| 双览能量 | DUAL | [themes/sf44-dual.sftheme](themes/sf44-dual.sftheme) |
 
 ## 适配说明
 
-- 六套主题均为版本 `1.2`，保留原主题 ID 与固定绑定；底栏统一为增强玻璃 + 中等折射。
+- 七套主题均为版本 `1.2`，保留原主题 ID 与固定绑定；底栏统一为增强玻璃 + 中等折射。
 - 已适配最新版四个主页面（首页、日志、配置、设置）、全部子菜单与独立页面、卡片/底栏/输入组件、Compose 弹窗和平台 AlertDialog。
 - 主题背景新增形状：晶蓝=waves、日光=organic、雾紫=rings、深海=waves、薄荷=blocks、朱砂=organic。
 - 樱花粉、芝麻树两套声明式样例不在本仓库发布范围内。
@@ -34,12 +35,14 @@ https://github.com/Axin-here/Sesame-F-Themes
 ## 直接导入
 
 - 单个主题：下载 `themes/` 下任意 `.sftheme`，在 **主题 → 主题包 → 导入主题包** 选择导入。
-- 合集包：下载根目录 `Sesame-F-6-Themes.zip`；新版芝麻粒-F 可直接导入该合集 ZIP，旧版请解压后逐个导入 `.sftheme`。
+- 六套主题合集：下载根目录 `Sesame-F-6-Themes.zip`；七套主题合集：下载根目录 `Sesame-F-7-Themes.zip`。新版芝麻粒-F 可直接导入合集 ZIP，旧版请解压后逐个导入 `.sftheme`。
 
 ## 校验值
 
 
 - `Sesame-F-6-Themes.zip` SHA-256：`A88348EE10F9A67858DE1F21900984E61344BC99BFC271B477D3DD6AEDF4BC41`
+- `Sesame-F-7-Themes.zip` SHA-256：`33CEB814FBFBC7737E5E2BABDCF33B4C186B3A7C104ABC0EDF2931ED8BE332D1`
+- `themes/sf44-dual.sftheme` SHA-256：`98BC5E846C5AD75F59AEFF8571058AFA81FA3D4245D84151FAB6A56AA0672D2F`
 
 ## 来源与授权
 
