@@ -25,7 +25,7 @@ https://github.com/Axin-here/Sesame-F-Themes
 
 ## 适配说明
 
-- 六套主题均为版本 `1.1`，保留原主题 ID 与固定绑定。
+- 六套主题均为版本 `1.2`，保留原主题 ID 与固定绑定；底栏统一为增强玻璃 + 中等折射。
 - 已适配最新版四个主页面（首页、日志、配置、设置）、全部子菜单与独立页面、卡片/底栏/输入组件、Compose 弹窗和平台 AlertDialog。
 - 主题背景新增形状：晶蓝=waves、日光=organic、雾紫=rings、深海=waves、薄荷=blocks、朱砂=organic。
 - 樱花粉、芝麻树两套声明式样例不在本仓库发布范围内。
@@ -39,7 +39,7 @@ https://github.com/Axin-here/Sesame-F-Themes
 ## 校验值
 
 
-- `Sesame-F-6-Themes.zip` SHA-256：`09E5DAE46C7B1007A086317ACAA03F5571AED13D2ED80CF542F946D8319D00E7`
+- `Sesame-F-6-Themes.zip` SHA-256：`A88348EE10F9A67858DE1F21900984E61344BC99BFC271B477D3DD6AEDF4BC41`
 
 ## 来源与授权
 
