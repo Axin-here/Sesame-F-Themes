@@ -30,7 +30,7 @@ https://github.com/Axin-here/Sesame-F-Themes
 - 已适配最新版四个主页面（首页、日志、配置、设置）、全部子菜单与独立页面、卡片/底栏/输入组件、Compose 弹窗和平台 AlertDialog。
 - 主题背景新增形状：晶蓝=waves、日光=organic、雾紫=rings、深海=waves、薄荷=blocks、朱砂=organic。
 - 樱花粉、芝麻树两套声明式样例不在本仓库发布范围内。
-- 建议使用支持合集 ZIP 与多选导入的芝麻粒-F 测试版 `3.11.0-test` 或更新版本；旧版本仍可通过单个 `.sftheme` 导入。
+- 建议使用支持双览布局与合集 ZIP 导入的芝麻粒-F 测试版 `3.12.0-test` 或更新版本；旧版本仍可通过单个 `.sftheme` 导入。
 
 ## 直接导入
 
