@@ -26,7 +26,7 @@ https://github.com/Axin-here/Sesame-F-Themes
 
 ## 适配说明
 
-- 六套原布局主题为版本 `1.2`；双览能量升级到版本 `1.3`，使用标准玻璃 + 中等折射以兼容芝麻粒-F 3.9.7。
+- 六套原布局主题为版本 `1.2`；双览能量升级到版本 `1.4`，与其他主题统一使用增强玻璃 + 中等折射。
 - 已适配最新版四个主页面（首页、日志、配置、设置）、全部子菜单与独立页面、卡片/底栏/输入组件、Compose 弹窗和平台 AlertDialog。
 - 主题背景新增形状：晶蓝=waves、日光=organic、雾紫=rings、深海=waves、薄荷=blocks、朱砂=organic。
 - 樱花粉、芝麻树两套声明式样例不在本仓库发布范围内。
@@ -42,8 +42,8 @@ https://github.com/Axin-here/Sesame-F-Themes
 
 - `Sesame-F-6-Themes.zip` SHA-256：`A88348EE10F9A67858DE1F21900984E61344BC99BFC271B477D3DD6AEDF4BC41`
 - `Sesame-F-7-Themes.zip` SHA-256：`33CEB814FBFBC7737E5E2BABDCF33B4C186B3A7C104ABC0EDF2931ED8BE332D1`
-- `themes/sf44-dual.sftheme` v1.3 SHA-256：`6B8767FAA12CB0626F5DC13373FB9F5EF1B0B2A30BB77D2009032B2421C4B047`
-- `Sesame-F-7-Themes.zip` 更新后 SHA-256：`34A8DB8BB8B2FFF03F231C53473CA23EEDD32613B694F4BC01BD4E23906E84B4`
+- `themes/sf44-dual.sftheme` v1.4 SHA-256：`354D1AE712F646C3E65AC72FE14F0D912C10E1BEE8B9E3C80456F1FD7DA5C678`
+- `Sesame-F-7-Themes.zip` 更新后 SHA-256：`0EBEF3CA06D2845602727692CB559716BE553A8547B2EC2F13AF864A7AC187C2`
 
 ## 来源与授权
 
