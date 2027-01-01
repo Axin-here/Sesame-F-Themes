@@ -1,6 +1,6 @@
-# 芝麻粒-F 主题仓库（六套兼容布局主题）
+# 芝麻粒-F 主题仓库（七套兼容布局主题）
 
-本仓库提供六套适配芝麻粒-F 最新版的兼容布局主题包，支持芝麻粒-F 的 **在线主题 / 主题订阅**。
+本仓库提供七套兼容布局主题包，以芝麻粒-F 3.10.0 正式版为适配目标，支持芝麻粒-F 的 **在线主题 / 主题订阅**。
 
 ## 订阅地址
 
@@ -12,7 +12,7 @@ https://github.com/Axin-here/Sesame-F-Themes
 
 软件会递归扫描仓库内所有 `.sftheme` 文件，本仓库主题位于 `themes/` 目录。
 
-## 六套主题
+## 七套主题
 
 | 主题 | 布局 | 主题包 |
 | --- | --- | --- |
@@ -26,24 +26,23 @@ https://github.com/Axin-here/Sesame-F-Themes
 
 ## 适配说明
 
-- 六套原布局主题为版本 `1.2`；双览能量升级到版本 `1.4`，与其他主题统一使用增强玻璃 + 中等折射。
+- 双览能量版本为 `1.5`：保留 DUAL 布局与原壁纸，底栏选中项和未选中项在浅色、深色模式下均对齐晶蓝轻透配色；玻璃档位继续与其他主题一致。
 - 已适配最新版四个主页面（首页、日志、配置、设置）、全部子菜单与独立页面、卡片/底栏/输入组件、Compose 弹窗和平台 AlertDialog。
 - 主题背景新增形状：晶蓝=waves、日光=organic、雾紫=rings、深海=waves、薄荷=blocks、朱砂=organic。
 - 樱花粉、芝麻树两套声明式样例不在本仓库发布范围内。
-- 建议使用支持双览布局与合集 ZIP 导入的芝麻粒-F 测试版 `3.12.0-test` 或更新版本；旧版本仍可通过单个 `.sftheme` 导入。
+- 双览能量需要 [芝麻粒-F 3.10.0 正式版](https://github.com/Daqinshihuang/Sesame-F/releases/tag/v3.10.0) 或更新版本。3.10.0 包含 [DUAL 布局及底栏修复](https://github.com/Daqinshihuang/Sesame-F/pull/51)，不需要安装测试版。3.9.7 正式版请继续使用原六套布局。
 
 ## 直接导入
 
 - 单个主题：下载 `themes/` 下任意 `.sftheme`，在 **主题 → 主题包 → 导入主题包** 选择导入。
-- 六套主题合集：下载根目录 `Sesame-F-6-Themes.zip`；七套主题合集：下载根目录 `Sesame-F-7-Themes.zip`。新版芝麻粒-F 可直接导入合集 ZIP，旧版请解压后逐个导入 `.sftheme`。
+- 六套主题合集：下载根目录 `Sesame-F-6-Themes.zip`；七套主题合集：下载根目录 `Sesame-F-7-Themes.zip`。解压合集后逐个导入 `.sftheme`；若当前版本的导入入口支持合集 ZIP，也可以直接选择 ZIP。
 
 ## 校验值
 
 
-- `Sesame-F-6-Themes.zip` SHA-256：`A88348EE10F9A67858DE1F21900984E61344BC99BFC271B477D3DD6AEDF4BC41`
-- `Sesame-F-7-Themes.zip` SHA-256：`33CEB814FBFBC7737E5E2BABDCF33B4C186B3A7C104ABC0EDF2931ED8BE332D1`
-- `themes/sf44-dual.sftheme` v1.4 SHA-256：`354D1AE712F646C3E65AC72FE14F0D912C10E1BEE8B9E3C80456F1FD7DA5C678`
-- `Sesame-F-7-Themes.zip` 更新后 SHA-256：`0EBEF3CA06D2845602727692CB559716BE553A8547B2EC2F13AF864A7AC187C2`
+- `Sesame-F-6-Themes.zip` SHA-256：`BEB6B10A7220C8BD89C565E5F005ECCCED8A0640D0CFC6EF8C677AED1FE40380`
+- `themes/sf44-dual.sftheme` v1.5 SHA-256：`76DDD487102946C3236D6600D96581927C1E95801449647AAA246C8781B43D4E`
+- `Sesame-F-7-Themes.zip` SHA-256：`49B25102DB6B1D1213D2C4FB3694134B8340609EAC92F30A427E1D2DD4275403`
 
 ## 来源与授权
 
